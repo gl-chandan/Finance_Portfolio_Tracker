@@ -3,7 +3,7 @@ import axios from "axios";
 
 function App(){
 
-const API="http://localhost:5000";
+const API="https://finance-portfolio-tracker.onrender.com";
 
 const [name,setName]=useState("");
 const [price,setPrice]=useState("");
